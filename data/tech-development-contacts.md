@@ -1,6 +1,6 @@
 # Tech & development — contacts
 
-Enriched: `2026-12-07T18:30:26.128240+00:00`
+Enriched: `2026-12-11T22:54:18.817249+00:00`
 Rows: **0** · with contact: **0** · with email: **0**
 Unique contact people: **0**
 
